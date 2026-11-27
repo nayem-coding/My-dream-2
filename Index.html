@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Welcome App</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(135deg, #00c6ff, #7b2ff7);
+    min-height: 100vh;
+    color: white;
+}
+
+.container {
+    padding: 50px 20px;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    display: block;
+    width: 80%;
+    max-width: 300px;
+    margin: 20px auto;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.youtube {
+    background: #ff0000;
+}
+
+.facebook {
+    background: #1877f2;
+}
+
+.whatsapp {
+    background: #25d366;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Welcome!</h1>
+<p>Welcome to My First App</p>
+
+<button class="youtube"
+onclick="window.open('https://youtube.com','_blank')">
+YouTube
+</button>
+
+<button class="facebook"
+onclick="window.open('https://facebook.com','_blank')">
+Facebook
+</button>
+
+<button class="whatsapp"
+onclick="window.open('https://whatsapp.com','_blank')">
+WhatsApp
+</button>
+
+</div>
+
+</body>
+</html>
